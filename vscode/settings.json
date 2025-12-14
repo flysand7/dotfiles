@@ -1,0 +1,108 @@
+{
+    // Disable "Trust this Workspace?" prompt on vscode startup.
+    "security.workspace.trust.banner": "never",
+    "security.workspace.trust.enabled": false,
+
+    // Fonts
+    "editor.fontFamily": "'Font Awesome 5 Brands', 'monospace', monospace",
+
+    // Disable confirmations for Explorer interactions.
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmDelete": false,
+    
+    // Editor layout.
+    "workbench.activityBar.location": "top",
+
+    // Smooth block cursor.
+    "editor.cursorStyle": "block",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "solid",
+
+    // Enable ruler at 100 (soft) and 120 (hard).
+    "editor.rulers": [
+        { "column": 30, "color": "#111" },
+        { "column": 80, "color": "#222" },
+        { "column": 100, "color": "#433" },
+        { "column": 120, "color": "#522" },
+    ],
+
+    // Color and Icon theme
+    "workbench.colorTheme": "flysand's spring breeze",
+    "workbench.iconTheme": "vscode-great-icons",
+
+    // Remove extra colors in the editor and the workspace.
+    "explorer.decorations.colors": false,
+    "editor.bracketPairColorization.enabled": false,
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+
+    // Remove the inlay hints.
+    "editor.inlayHints.enabled": "off",
+
+    // Disable the typing cruft that gets in the way.
+    "editor.autoClosingBrackets": "never",
+    "editor.autoClosingComments": "never",
+    "editor.autoClosingQuotes": "never",
+    "editor.autoSurround": "never",
+    "editor.autoClosingOvertype": "never",
+    "editor.autoClosingDelete": "never",
+    "html.autoCreateQuotes": false,
+    "html.autoClosingTags": false,
+    "javascript.autoClosingTags": false,
+
+    // Disable format on save.
+    "editor.formatOnSave": false,
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "never",
+    },
+
+    // Indentation rules
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+
+    // Do not let vscode stop the .editorconfig plugin from setting the indent size.
+    // And disable autoindent.
+    "editor.detectIndentation": false,
+
+    // Disable telemetry.
+    "redhat.telemetry.enabled": false,
+
+    // Commit message
+    "[git-commit]": {
+        "editor.rulers": [72, 50],
+        "editor.wordWrap": "off",
+    },
+
+    // Languages
+    "files.associations": {
+        "bun.lock": "jsonl",
+        "tsconfig.json": "jsonl",
+        "*.sql": "postgres",
+    },
+
+    // OLS settings
+    "ols.debug.engine": "vadimcn.vscode-lldb",
+    "ols.trace.server": "verbose",
+    
+    // I have no idea what that is
+    "explorer.fileNesting.patterns": {
+        "*.ts": "${capture}.js",
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+        "*.jsx": "${capture}.js",
+        "*.tsx": "${capture}.ts",
+        "tsconfig.json": "tsconfig.*.json",
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+        "Cargo.toml": "Cargo.lock",
+        "*.sqlite": "${capture}.${extname}-*",
+        "*.db": "${capture}.${extname}-*",
+        "*.sqlite3": "${capture}.${extname}-*",
+        "*.db3": "${capture}.${extname}-*",
+        "*.sdb": "${capture}.${extname}-*",
+        "*.s3db": "${capture}.${extname}-*"
+    },
+    "database-client.autoSync": true,
+    "workbench.editorAssociations": {
+        "{hexdiff}:/**/*.*": "hexEditor.hexedit",
+        "*.bin": "hexEditor.hexedit"
+    },
+}
